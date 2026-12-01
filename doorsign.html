@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Door sign — The Missing North Star</title>
+<style>
+@font-face{font-family:'Cinzel Decorative';src:url(assets/fonts/cinzel-decorative-latin-700-normal.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Cinzel';src:url(assets/fonts/cinzel-latin-700-normal.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'EB Garamond';src:url(assets/fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English';src:url(assets/fonts/im-fell-english-latin-400-italic.woff2) format('woff2');font-style:italic}
+
+@page { size: A4; margin: 0 }
+* { box-sizing: border-box }
+html, body { margin: 0; padding: 0 }
+body { font-family: 'EB Garamond', serif; color: #1c1c1c; font-size: 12.6pt; line-height: 1.4;
+       -webkit-print-color-adjust: exact; print-color-adjust: exact }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; break-after: page }
+.page:last-child { page-break-after: auto; break-after: auto }
+.frame { position: absolute; left: 0; top: 0; width: 210mm; height: 297mm; z-index: 0 }
+.inner { position: absolute; left: 21mm; right: 21mm; top: 19mm; bottom: 20mm; z-index: 1; display: flex; flex-direction: column }
+.kicker { font-family: 'Cinzel'; font-weight: 700; font-size: 8.6pt; letter-spacing: .14em; color: #a8843a; text-transform: uppercase; text-align: center }
+h1 { font-family: 'Cinzel Decorative'; font-weight: 700; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'dlig' 0; color: #1d3a2c; font-size: 23pt; line-height: 1.12; text-align: center; margin: 1.2mm 0 2mm }
+h2 { font-family: 'Cinzel'; font-weight: 700; color: #1d3a2c; font-size: 13pt; margin: 3mm 0 1.5mm; letter-spacing: .04em }
+.vign { text-align: center; margin: 0 0 3mm } .vign svg { width: 150mm; height: auto }
+p { margin: 0 0 2.2mm; text-align: justify; hyphens: auto }
+p.d { font-style: italic; padding-left: 4mm; text-align: left }
+.verse { font-family: 'IM Fell English'; font-style: italic; font-size: 13pt; line-height: 1.42; text-align: center; margin: 2mm 0 3mm; white-space: pre }
+.verse.small { font-size: 12pt; margin: 1mm 0 2mm }
+.verse.left { text-align: left; padding-left: 4mm }
+.handover { border-left: 0.6mm solid #c9a85a; padding: 1mm 0 0.5mm 4mm; margin: 0 0 3mm; color: #333 }
+.handover p { font-size: 11.6pt }
+.object { border: 0.35mm dashed #a8843a; border-radius: 2mm; padding: 2mm 4mm; margin: 0 0 3.5mm; font-size: 11pt; background: #fffdf7; display: flex; gap: 3mm; align-items: center }
+.object .ico { font-family: 'Cinzel'; color: #a8843a; font-size: 16pt }
+.task { border: 0.45mm solid #a8843a; border-radius: 2.5mm; padding: 3mm 5mm; margin: 3mm 0; background: #fdfaf2 }
+.task .tt { font-family: 'Cinzel'; font-weight: 700; color: #9b2a24; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1mm }
+.task p { margin: 0 0 1mm; text-align: left }
+.center { text-align: center }
+.grow { flex: 1 }
+.foot { margin-top: auto; text-align: center; font-size: 10pt; color: #444; border-top: 0.3mm solid #c9a85a; padding-top: 2mm }
+.foot b { font-family: 'Cinzel'; color: #1d3a2c; font-size: 9.5pt; letter-spacing: .05em }
+.foot .sm { display: block; font-size: 8.6pt; color: #8a8f8a; margin-top: 0.6mm }
+.imark { width: 0.95em; height: 0.95em; vertical-align: -0.12em; display: inline-block }
+table { border-collapse: collapse }
+.cutline { border: 0.3mm dashed #888 }
+
+body{background:#ddd} .page{background:#fff;margin:10mm auto;box-shadow:0 2px 12px rgba(0,0,0,.25)} .q .inner{top:16mm;bottom:12mm}
+.help{max-width:210mm;margin:8mm auto 0;font:16px/1.45 Georgia,serif;background:#fff8e6;border:2px solid #a8843a;border-radius:10px;padding:12px 16px}
+.help button{font:inherit;font-size:18px;padding:10px 18px;background:#1d3a2c;color:#fff;border:0;border-radius:8px;cursor:pointer}
+.help input{font:inherit;width:100%;padding:6px}
+@media print{.help{display:none} body{background:#fff} .page{margin:0;box-shadow:none}}
+</style></head><body>
+<div class="help"><b>Door sign with your QR code.</b> This page creates the big question mark with the QR code for your Codebook.<br>
+1. Check the web address below (it should be the address of your Codebook start page).<br>
+2. Click <b>Print</b> — choose A4, <b>scale 100 % / “Actual size”</b>, margins “None” or “Default”.<br>
+3. Scan the printed code with two phones before you hang it up.<br>
+<label>Web address: <input id="u"></label><br><br><button onclick="window.print()">Print the door sign</button></div>
+<section class="page q"><svg xmlns="http://www.w3.org/2000/svg" class="frame" width="210mm" height="297mm" viewBox="0 0 210 297"><rect x="8" y="8" width="194" height="281" fill="none" stroke="#a8843a" stroke-width="0.6"/><rect x="9.6" y="9.6" width="190.8" height="277.8" fill="none" stroke="#1d3a2c" stroke-width="0.25"/><g transform="translate(15,15) rotate(20) scale(0.55)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/><g transform="scale(-1,1) rotate(25)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/></g><circle cx="0" cy="1.5" r="2.2" fill="#9b2a24"/><circle cx="3" cy="3" r="2" fill="#9b2a24"/><circle cx="-2" cy="3.6" r="1.9" fill="#9b2a24"/></g><g transform="translate(195,15) rotate(160) scale(0.55)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/><g transform="scale(-1,1) rotate(25)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/></g><circle cx="0" cy="1.5" r="2.2" fill="#9b2a24"/><circle cx="3" cy="3" r="2" fill="#9b2a24"/><circle cx="-2" cy="3.6" r="1.9" fill="#9b2a24"/></g><g transform="translate(15,282) rotate(-20) scale(0.55)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/><g transform="scale(-1,1) rotate(25)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/></g><circle cx="0" cy="1.5" r="2.2" fill="#9b2a24"/><circle cx="3" cy="3" r="2" fill="#9b2a24"/><circle cx="-2" cy="3.6" r="1.9" fill="#9b2a24"/></g><g transform="translate(195,282) rotate(200) scale(0.55)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/><g transform="scale(-1,1) rotate(25)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/></g><circle cx="0" cy="1.5" r="2.2" fill="#9b2a24"/><circle cx="3" cy="3" r="2" fill="#9b2a24"/><circle cx="-2" cy="3.6" r="1.9" fill="#9b2a24"/></g><circle cx="79.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="83.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="87.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="91.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="95.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="99.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="103.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="107.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="111.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="115.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="119.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="123.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="127.0" cy="8" r="0.5" fill="#a8843a"/><circle cx="131.0" cy="8" r="0.5" fill="#a8843a"/></svg><div class="inner"><div style="text-align:center;margin-top:4mm"><div style="font-family:'Cinzel Decorative';font-weight:700;font-variant-ligatures:none;color:#1d3a2c;font-size:25pt;line-height:1.15">The North Star is missing.</div><div style="font-family:'IM Fell English';font-style:italic;font-size:19pt;color:#1c1c1c;margin-top:1mm">Will you help us find it?</div></div><div style="margin-top:2mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 210 230" width="168mm" height="184mm" style="display:block;margin:0 auto"><path d="M58,92 C58,58 82,40 106,40 C134,40 154,60 154,86 C154,108 140,120 124,130 C110,139 105,148 105,160 L105,166" fill="none" stroke="#1d3a2c" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/><path d="M58,92 C58,58 82,40 106,40 C134,40 154,60 154,86 C154,108 140,120 124,130 C110,139 105,148 105,160 L105,166" fill="none" stroke="#c9a85a" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M58,92 C58,58 82,40 106,40 C134,40 154,60 154,86 C154,108 140,120 124,130 C110,139 105,148 105,160 L105,166" fill="none" stroke="#e3cd8f" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 6" opacity="0.9"/><g transform="translate(150,150) rotate(15) scale(1.3)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/><g transform="scale(-1,1) rotate(25)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/></g><circle cx="0" cy="1.5" r="2.2" fill="#9b2a24"/><circle cx="3" cy="3" r="2" fill="#9b2a24"/><circle cx="-2" cy="3.6" r="1.9" fill="#9b2a24"/></g><g transform="translate(62,116) rotate(-30) scale(1.0)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/><g transform="scale(-1,1) rotate(25)"><path d="M0,0 C4,-3 7,-2 9,-5 C9,-2 12,-1 14,-3 C13,0 16,1 18,0 C16,2 16,5 18,6 C15,6 13,8 12,10 C11,8 8,8 6,10 C6,7 3,6 0,0Z" fill="#2f5a44" stroke="#1d3a2c" stroke-width="0.5"/></g><circle cx="0" cy="1.5" r="2.2" fill="#9b2a24"/><circle cx="3" cy="3" r="2" fill="#9b2a24"/><circle cx="-2" cy="3.6" r="1.9" fill="#9b2a24"/></g><rect x="73" y="183" width="64" height="64" rx="5" fill="#fff" stroke="#1d3a2c" stroke-width="1.6"/><rect x="75.5" y="185.5" width="59" height="59" rx="3.5" fill="none" stroke="#a8843a" stroke-width="0.5"/><g id="qrslot"></g></svg></div><div style="text-align:center;margin-top:3mm;font-family:Cinzel;font-weight:700;color:#9b2a24;font-size:17pt;letter-spacing:.06em">Scan the code to begin</div><p id="url" style="text-align:center;font-size:11pt;color:#444;margin:1mm 0 0">or open: <b></b></p></div></section>
+<script src="assets/qrcode.js"></script>
+<script>
+(function(){
+  var base = location.href.split('#')[0].split('?')[0].replace(/doorsign\.html$/, '');
+  var inp = document.getElementById('u'); inp.value = base;
+  function draw(){
+    var url = inp.value.trim(); var qr = qrcode(0, 'M'); qr.addData(url); qr.make();
+    var n = qr.getModuleCount(), q = 4, tot = n + 2*q, s = 54 / tot, r = '';
+    for (var y=0;y<n;y++) for (var x=0;x<n;x++) if (qr.isDark(y,x)) r += '<rect x="'+(78+(x+q)*s).toFixed(4)+'" y="'+(188+(y+q)*s).toFixed(4)+'" width="'+(s+0.01).toFixed(4)+'" height="'+(s+0.01).toFixed(4)+'"/>';
+    document.getElementById('qrslot').innerHTML = '<rect x="78" y="188" width="54" height="54" fill="#fff"/><g fill="#000">'+r+'</g>';
+    document.querySelector('#url b').textContent = url.replace(/^https?:\/\//,'').replace(/\/$/,'');
+  }
+  inp.addEventListener('input', draw); draw();
+})();
+</script></body></html>
